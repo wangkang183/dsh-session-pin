@@ -1,0 +1,3 @@
+- insert:
+    - id: session-pin
+      name: '@local/session-pin'

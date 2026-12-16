@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session pinning",
+    "description": "Adds a Pinned sessions area directly under the WorkSpaces heading in the sidebar, aggregating pinned sessions from different workspaces. Each row shows the session title and its workspace, opens the session on click, and has an unpin control; the area can be collapsed or expanded and shows a hint while empty. Hover or keyboard-focus a workspace session row and click its pin button to pin it, or use the pin button in a conversation header to pin the active session. Everything stays inline with no dialog, shares DSH's native persistent pin state, and survives a refresh or restart. A new session becomes pinnable after its first message."
+  }
+}
